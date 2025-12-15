@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>Emmanuel</h1>
+        <p>Aspiring Software Engineer</p>
+        <p>I am learning web development and building projects.</p>
+
+        <button>Contact Me</button>
+    </div>
+
+</body>
+</html>
